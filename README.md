@@ -90,6 +90,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
+| [0704-binary-search](https://github.com/ankitharamesha/dsa-solutions/tree/main/0704-binary-search/) | Easy |
 | [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -142,6 +143,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/ankitharamesha/dsa-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0704-binary-search](https://github.com/ankitharamesha/dsa-solutions/tree/main/0704-binary-search/) | Easy |
 | [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
