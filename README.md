@@ -63,6 +63,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ankitharamesha/dsa-solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0088-merge-sorted-array](https://github.com/ankitharamesha/dsa-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,11 +89,13 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/ankitharamesha/dsa-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +106,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0242-valid-anagram](https://github.com/ankitharamesha/dsa-solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,4 +209,8 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
