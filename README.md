@@ -51,6 +51,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ankitharamesha/dsa-solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -86,6 +87,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +100,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0018-4sum](https://github.com/ankitharamesha/dsa-solutions/tree/main/0018-4sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ankitharamesha/dsa-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0242-valid-anagram](https://github.com/ankitharamesha/dsa-solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -183,4 +186,12 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 <!---LeetCode Topics End-->
