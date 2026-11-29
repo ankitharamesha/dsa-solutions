@@ -88,6 +88,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +138,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/ankitharamesha/dsa-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -194,4 +196,13 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0729-my-calendar-i](https://github.com/ankitharamesha/dsa-solutions/tree/main/0729-my-calendar-i/) | Medium |
 <!---LeetCode Topics End-->
