@@ -5,7 +5,7 @@ for(int r = 0; r < grid.length; r++){
     for(int c =0; c< grid[0].length; c++){
         if(grid[r][c] == '1'){
             count++;
-            dfs(grid, r, c);
+            dfs(grid,r  , c);
         }
     }
 }
