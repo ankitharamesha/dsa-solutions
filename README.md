@@ -47,6 +47,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0058-length-of-last-word](https://github.com/ankitharamesha/dsa-solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/ankitharamesha/dsa-solutions/tree/main/0067-add-binary/) | Easy |
 | [0242-valid-anagram](https://github.com/ankitharamesha/dsa-solutions/tree/main/0242-valid-anagram/) | Easy |
+| [1143-longest-common-subsequence](https://github.com/ankitharamesha/dsa-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +71,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0005-longest-palindromic-substring](https://github.com/ankitharamesha/dsa-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/ankitharamesha/dsa-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0070-climbing-stairs](https://github.com/ankitharamesha/dsa-solutions/tree/main/0070-climbing-stairs/) | Easy |
+| [1143-longest-common-subsequence](https://github.com/ankitharamesha/dsa-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -234,4 +236,8 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
+## Longest Common Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1143-longest-common-subsequence](https://github.com/ankitharamesha/dsa-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
