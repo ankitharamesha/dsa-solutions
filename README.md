@@ -89,6 +89,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0088-merge-sorted-array](https://github.com/ankitharamesha/dsa-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
@@ -178,6 +179,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0100-same-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -194,6 +196,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0101-symmetric-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ankitharamesha/dsa-solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,4 +226,12 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
