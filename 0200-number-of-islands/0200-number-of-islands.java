@@ -20,7 +20,8 @@ private void dfs(char[][]grid, int r, int c){
 
     dfs(grid, r+1, c);
     dfs(grid, r-1, c);
-    dfs(grid, r, c+1);
     dfs(grid, r, c-1);
+    dfs(grid, r, c+1);
+    
 }
 }
