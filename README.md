@@ -71,6 +71,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0005-longest-palindromic-substring](https://github.com/ankitharamesha/dsa-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/ankitharamesha/dsa-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0070-climbing-stairs](https://github.com/ankitharamesha/dsa-solutions/tree/main/0070-climbing-stairs/) | Easy |
+| [0198-house-robber](https://github.com/ankitharamesha/dsa-solutions/tree/main/0198-house-robber/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/ankitharamesha/dsa-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
@@ -91,6 +92,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0088-merge-sorted-array](https://github.com/ankitharamesha/dsa-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ankitharamesha/dsa-solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitharamesha/dsa-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0198-house-robber](https://github.com/ankitharamesha/dsa-solutions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/ankitharamesha/dsa-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
