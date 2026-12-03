@@ -90,6 +90,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0018-4sum](https://github.com/ankitharamesha/dsa-solutions/tree/main/0018-4sum/) | Medium |
 | [0035-search-insert-position](https://github.com/ankitharamesha/dsa-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0039-combination-sum](https://github.com/ankitharamesha/dsa-solutions/tree/main/0039-combination-sum/) | Medium |
+| [0056-merge-intervals](https://github.com/ankitharamesha/dsa-solutions/tree/main/0056-merge-intervals/) | Medium |
 | [0066-plus-one](https://github.com/ankitharamesha/dsa-solutions/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/ankitharamesha/dsa-solutions/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ankitharamesha/dsa-solutions/tree/main/0088-merge-sorted-array/) | Easy |
@@ -114,6 +115,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0015-3sum](https://github.com/ankitharamesha/dsa-solutions/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/ankitharamesha/dsa-solutions/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/ankitharamesha/dsa-solutions/tree/main/0018-4sum/) | Medium |
+| [0056-merge-intervals](https://github.com/ankitharamesha/dsa-solutions/tree/main/0056-merge-intervals/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ankitharamesha/dsa-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/ankitharamesha/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/ankitharamesha/dsa-solutions/tree/main/0220-contains-duplicate-iii/) | Hard |
@@ -233,6 +235,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/ankitharamesha/dsa-solutions/tree/main/0056-merge-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/ankitharamesha/dsa-solutions/tree/main/0455-assign-cookies/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
