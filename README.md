@@ -16,6 +16,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | [0007-reverse-integer](https://github.com/ankitharamesha/dsa-solutions/tree/main/0007-reverse-integer/) | Medium |
 | [0012-integer-to-roman](https://github.com/ankitharamesha/dsa-solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0029-divide-two-integers](https://github.com/ankitharamesha/dsa-solutions/tree/main/0029-divide-two-integers/) | Medium |
+| [0062-unique-paths](https://github.com/ankitharamesha/dsa-solutions/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/ankitharamesha/dsa-solutions/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/ankitharamesha/dsa-solutions/tree/main/0067-add-binary/) | Easy |
 | [0070-climbing-stairs](https://github.com/ankitharamesha/dsa-solutions/tree/main/0070-climbing-stairs/) | Easy |
@@ -70,6 +71,7 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ankitharamesha/dsa-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/ankitharamesha/dsa-solutions/tree/main/0022-generate-parentheses/) | Medium |
+| [0062-unique-paths](https://github.com/ankitharamesha/dsa-solutions/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ankitharamesha/dsa-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/ankitharamesha/dsa-solutions/tree/main/0198-house-robber/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/ankitharamesha/dsa-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -242,4 +244,8 @@ Data Structures and Algorithms practice: LeetCode &amp; GFG solutions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/ankitharamesha/dsa-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/ankitharamesha/dsa-solutions/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
